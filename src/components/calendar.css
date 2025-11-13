@@ -1,0 +1,41 @@
+.calendar {
+  display: inline-block;
+  background-color: #111;
+  color: #ccc;
+  padding: 16px;
+  border-radius: 8px;
+  font-family: monospace;
+}
+
+.month-year {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 30px);
+  gap: 5px;
+  justify-content: center;
+}
+
+.day-header {
+  font-weight: bold;
+  color: #aaa;
+  text-align: center;
+}
+
+.day-cell {
+  text-align: center;
+  padding: 4px;
+  border-radius: 4px;
+  background-color: #222;
+}
+
+.day-cell.highlight {
+  background-color: #4CAF50;
+  color: white;
+  font-weight: bold;
+}
